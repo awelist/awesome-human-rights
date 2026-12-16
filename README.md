@@ -54,6 +54,7 @@ Human Rights are universal moral principles and legal guarantees that protect in
 - [World Justice Project Rule of Law Index](https://worldjusticeproject.org/our-work/research-and-data/wjp-rule-law-index-2023) – Measures adherence to rule of law across nations.
 - [UCDP Conflict Data Program](https://ucdp.uu.se/) – Data on global organized violence.
 - [Minorities at Risk Project](https://www.mar.umd.edu/) – Tracks ethnic group rights and risks worldwide.
+- [Youth Rights Index](https://mycroftroark.github.io/youth-rights-index/) – Compares young people’s legal autonomy in 184 jurisdictions across 24 areas, including work, education and independent residence.
 
 ## Research Tools
 
